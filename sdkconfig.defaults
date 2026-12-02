@@ -1,0 +1,5 @@
+CONFIG_IDF_TARGET="esp32c3"
+# SuperMini: la consola del sistema va por el USB nativo (USB-Serial/JTAG)
+CONFIG_ESP_CONSOLE_USB_SERIAL_JTAG=y
+# Menos mensajes del sistema mezclados con los nuestros
+CONFIG_LOG_DEFAULT_LEVEL_WARN=y
